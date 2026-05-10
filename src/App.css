@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ion-text: #e2e8f0;
+  --color-ion-dim: #94a3b8;
+  --color-ion-placeholder: #475569;
+  --color-ion-blue: #38bdf8;
+  --color-glass-border: rgba(255, 255, 255, 0.15);
+  --color-glass-bg: rgba(0, 0, 0, 0.25);
+
+  --animate-float-1: float-1 24s ease-in-out infinite;
+  --animate-float-2: float-2 32s ease-in-out infinite;
+  --animate-fade-in: fadeIn 200ms ease-out;
+
+  @keyframes float-1 {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    20% { transform: translate(180px, -90px) scale(1.2); }
+    40% { transform: translate(-100px, 140px) scale(0.85); }
+    60% { transform: translate(140px, 70px) scale(1.15); }
+    80% { transform: translate(-150px, -80px) scale(0.9); }
+  }
+
+  @keyframes float-2 {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    20% { transform: translate(-140px, 100px) scale(0.9); }
+    40% { transform: translate(180px, -70px) scale(1.2); }
+    60% { transform: translate(-120px, -120px) scale(1.1); }
+    80% { transform: translate(100px, 120px) scale(0.85); }
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: transparent;
+  overflow: hidden;
+}
+
+* {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.theme-transition {
+  transition: background-color 700ms ease, color 700ms ease;
+}
+
+.custom-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 2px;
+}
+.custom-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
