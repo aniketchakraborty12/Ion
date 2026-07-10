@@ -15,8 +15,8 @@ export const TitleBar = (): JSX.Element => {
             data-tauri-drag-region
             className="shrink-0 flex items-center justify-between px-5 py-2.5"
         >
-            <div className="flex items-center gap-2">
-                <span className="text-base leading-none">⚡</span>
+            <div className="flex items-center gap-1">
+                <img src="../../src-tauri/icons/32x32.png" alt="Ion Icon" className="h-6" />
                 <span
                     className="text-[11px] font-semibold tracking-[0.15em] text-white/30 uppercase"
                 >
